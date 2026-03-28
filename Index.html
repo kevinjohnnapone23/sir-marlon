@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMCC-CCIS Week 2025 - Campus Event Showcase</title>
+    <style>
+        :root {
+            --primary-green: #1a8927;
+            --bg-light: #f4f7f9;
+            --card-bg: #ffffff;
+            --text-dark: #333;
+            --code-bg: #0b2211;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        
+        header {
+            background-color: var(--primary-green);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        header h1 { margin: 0; font-size: 2rem; }
+        header p { margin: 10px 0 0; opacity: 0.9; }
+
+        
+        nav {
+            background-color: #e9ecef;
+            padding: 10px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--primary-green);
+            font-weight: bold;
+            margin-right: 20px;
+        }
+
+        
+        .container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        section, aside {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        
+        h2 { border-bottom: none; margin-top: 0; }
+        
+        .hero-img-container {
+            border: 2px solid var(--primary-green);
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            background-color: #f9f9f9;
+        }
+
+        .hero-img-container img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .btn-toggle {
+            background-color: var(--primary-green);
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-bottom: 15px;
+        }
+
+        
+        pre {
+            background-color: var(--code-bg);
+            color: #d1d1d1;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            font-size: 0.9rem;
+        }
+
+        code { font-family: 'Courier New', Courier, monospace; color: #78e08f; }
+
+        .url-box {
+            background-color: var(--code-bg);
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            word-break: break-all;
+        }
+
+        
+        footer {
+            background-color: var(--primary-green);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        
+        @media (max-width: 768px) {
+            .container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SMCC-CCIS Week 2025 &ndash; Campus Event Showcase 🎓🎉</h1>
+        <p>Celebrating innovation, technology, and collaboration across the campus.</p>
+    </header>
+
+    <nav>
+        <a href="#overview">Overview</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#location">Location</a>
+        <a href="#faq">FAQ</a>
+        <a href="#tech-demo">Tech Demo</a>
+    </nav>
+
+    <div class="container">
+        <main>
+            <section id="overview">
+                <h2>Event Overview ★</h2>
+                <p><strong>SMCC-CCIS Week 2025</strong> is an annual campus event that highlights student projects, industry talks, and hands-on workshops about software development, cybersecurity, artificial intelligence, and more.</p>
+                <p>Join us for a week of learning, networking, and fun ♥ as we celebrate the power of technology in education & innovation.</p>
+                
+                <div class="hero-img-container">
+                    <img src="images.png" alt="CCIS Logo">
+                    <p style="color: var(--primary-green); font-weight: bold;">COLLEGE OF COMPUTING AND INFORMATION SCIENCES</p>
+                </div>
+            </section>
+
+            <section id="schedule">
+                <h2>Event Schedule ✓</h2>
+                <p>Here is a simplified view of the main events:</p>
+                <ul>
+                    <li>Day 1 &ndash; Opening Program & Keynote Talks</li>
+                    <li>Day 2 &ndash; Coding Hackathon 💻</li>
+                    <li>Day 3 &ndash; Robotics & IoT Exhibition 🤖</li>
+                    <li>Day 4 &ndash; Cybersecurity Awareness Sessions</li>
+                    <li>Day 5 &ndash; Project Showcase & Awarding Ceremony 🏆</li>
+                </ul>
+            </section>
+
+            <section id="location">
+                <h2>Event Location & Map</h2>
+                <p>All events will be held at the <strong>SMCC Main Campus &ndash; IT Building</strong>. Use the embedded map below to find the location easily.</p>
+                <div style="width: 100%; background: #e0e0e0; height: 250px; display: flex; align-items: center; justify-content: center; border-radius: 8px;">
+                    <p>[Embedded Google Maps Placeholder]</p>
+                </div>
+            </section>
+
+            <section id="faq">
+                <h2>Frequently Asked Questions (FAQ)</h2>
+                <p>Use the buttons below to interact with the page:</p>
+                <button class="btn-toggle">Toggle FAQ Visibility</button>
+                
+                <p><strong>1. Is the event open to all students?</strong></p>
+                <p>Yes, the event is open to all departments and year levels.</p>
+                
+                <p><strong>2. Do I need to register?</strong></p>
+                <p>Registration is required for competitions and workshops.</p>
+                
+                <p><strong>3. Is there a registration fee?</strong></p>
+                <p>No, all SMCC-CCIS Week 2025 activities are free of charge.</p>
+            </section>
+
+            <section id="tech-demo">
+                <h2>Tech Demo & Developer Notes</h2>
+                <h3>Sample Command (Using &lt;pre&gt; and &lt;code&gt;)</h3>
+                <pre><code>// Clone the SMCC-CCIS Week repo
+git clone https://github.com/example/ccisweek2025.git
+
+// Install dependencies
+npm install
+
+// Start development server
+npm run dev</code></pre>
+                
+                <p>To save your changes, press <kbd>Ctrl</kbd> + <kbd>S</kbd>. Example system output using <code>&lt;samp&gt;</code>: <samp>Build successful. No errors found.</samp></p>
+
+                <h3>Registration URL (URL Encoded)</h3>
+                <p>Example registration URL with encoded spaces and symbols:</p>
+                <div class="url-box">
+                    https://myschool.edu/events/register?event=IT%20Week%202025&section=A
+                </div>
+                <p><small>Here, <code>%20</code> represents a space character in the URL.</small></p>
+
+                <h3>HTML vs XHTML Example</h3>
+                <p>Compare the following snippets:</p>
+                <pre><code>&lt;!-- HTML-style (not strictly self-closed) --&gt;
+&lt;br&gt;
+&lt;img src="images/logo.png" alt="Event Logo"&gt;
+
+&lt;!-- XHTML-style (self-closed, lowercase, quoted attributes) --&gt;
+&lt;br /&gt;
+&lt;img src="images/logo.png" alt="Event Logo" /&gt;</code></pre>
+                <p><small>XHTML requires properly closed tags, lowercase element names, and quoted attributes.</small></p>
+            </section>
+        </main>
+
+        <aside>
+            <h3>Event Info & Contacts</h3>
+            <p>SMCC-CCIS Week 2025 is organized by the College of Computing & Information Sciences.</p>
+            <p>For inquiries, email: <a href="mailto:ccisweek@myschool.edu" style="color: var(--primary-green);">ccisweek@myschool.edu</a></p>
+            
+            <p>Event highlights:</p>
+            <ul>
+                <li>Live coding sessions</li>
+                <li>Industry speakers</li>
+                <li>Project exhibits</li>
+            </ul>
+            <hr>
+            <h3>Character Encoding</h3>
+            <p>This page uses UTF-8 encoding, defined as:</p>
+            <div class="url-box" style="font-size: 0.8rem;">
+                &lt;meta charset="UTF-8"&gt;
+            </div>
+            <p><small>Special characters & entities: &copy; 2025 SMCC-CCIS Week · All rights reserved.</small></p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>SMCC-CCIS Week 2025 &ndash; Campus Event Showcase | Made with HTML, CSS & JavaScript ✓</p>
+    </footer>
+
+</body>
+</html>
